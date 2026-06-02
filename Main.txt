@@ -39,7 +39,7 @@ Themes = {
         ["Color Text"] = Color3.fromRGB(255, 180, 255),
         ["Color Dark Text"] = Color3.fromRGB(210, 110, 255)
     },
-}
+},
 
 	Info = {
 		Version = "1.2.0"
